@@ -1,0 +1,17 @@
+{
+  "name": "ecommerce-advanced",
+  "version": "1.0.0",
+  "description": "Advanced E-commerce Platform",
+  "scripts": {
+    "client": "cd client && npm start",
+    "server": "cd server && npm start",
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "keywords": ["ecommerce", "react", "node", "mongodb"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
